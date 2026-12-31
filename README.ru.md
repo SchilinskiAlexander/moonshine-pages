@@ -6,6 +6,10 @@
 
 Требуется `schilinskialexander/moonshine-translatable`.
 
+![moonshine-pages: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pages/main/docs/images/pages.png)
+
+![moonshine-pages: Снимок экрана 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pages/main/docs/images/pages-form.png)
+
 ## Возможности
 
 - Страницы с переводимыми заголовком, слагом и содержанием (Markdown, HTML допускается)

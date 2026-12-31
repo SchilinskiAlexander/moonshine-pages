@@ -6,6 +6,10 @@ Inhaltsseiten für [MoonShine](https://getmoonshine.app) v5 (Laravel 13): Unters
 
 Benötigt `schilinskialexander/moonshine-translatable`.
 
+![moonshine-pages: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pages/main/docs/images/pages.png)
+
+![moonshine-pages: Bildschirmfoto 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pages/main/docs/images/pages-form.png)
+
 ## Funktionen
 
 - Seiten mit übersetzbarem Titel, Slug und Inhalt (Markdown, HTML erlaubt)

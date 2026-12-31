@@ -6,6 +6,10 @@ Content pages for [MoonShine](https://getmoonshine.app) v5 (Laravel 13): subpage
 
 Requires `schilinskialexander/moonshine-translatable`.
 
+![moonshine-pages: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pages/main/docs/images/pages.png)
+
+![moonshine-pages: Screenshot 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-pages/main/docs/images/pages-form.png)
+
 ## Features
 
 - Pages with translatable title, slug and content (Markdown, HTML allowed)
